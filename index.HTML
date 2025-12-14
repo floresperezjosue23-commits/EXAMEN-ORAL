@@ -1,0 +1,681 @@
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tipos de Aprendizaje y Autismo</title>
+    <style>
+        body {
+            background-color: #f8f9fa;
+            font-family: 'Arial', sans-serif;
+            margin: 0; /* Cambiado de 20px a 0 */
+            color: #333;
+            line-height: 1.6;
+        }
+        
+        .layout-cabecera {
+            background-color: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-bottom: 20px;
+        }
+        
+        .layout-cabecera h1 {
+            color: white;
+            text-decoration: none;
+            margin-bottom: 5px;
+        }
+        
+        .layout-cabecera p {
+            color: #ecf0f1;
+            text-align: center;
+        }
+        
+        .layout-menu {
+            background-color: #34495e;
+            display: flex;
+            justify-content: center;
+            padding: 15px 0;
+            margin-bottom: 20px;
+        }
+        
+        .layout-menu a {
+            color: white;
+            text-decoration: none;
+            padding: 10px 20px;
+            margin: 0 10px;
+            border-radius: 4px;
+            transition: background-color 0.3s;
+        }
+        
+        .layout-menu a:hover {
+            background-color: #3498db;
+        }
+        
+        .layout-contenedor {
+            display: flex;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        .layout-contenido {
+            flex: 3;
+            padding-right: 20px;
+        }
+        
+        .layout-sidebar {
+            flex: 1;
+            background-color: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            margin-left: 20px;
+        }
+        
+        .layout-sidebar h2 {
+            color: #2980b9;
+            font-size: 20px;
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 10px;
+            margin-top: 0;
+            margin-bottom: 15px;
+        }
+        
+        .layout-separador {
+            border: none;
+            border-top: 1px solid #ddd;
+            margin: 30px 0;
+        }
+        
+        .layout-pie {
+            background-color: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 30px;
+        }
+        
+        .contenedor {
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+        
+        .seccion {
+            background-color: white;
+            padding: 20px;
+            margin-bottom: 25px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            position: relative;
+        }
+        
+        .contenedor-imagenes {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+            margin: 20px 0;
+        }
+        
+        .caja-imagen {
+            width: 45%;
+            min-width: 250px;
+            text-align: center;
+        }
+        
+        .imagen-flotante {
+            float: right;
+            margin: 0 0 15px 15px;
+            width: 200px;
+        }
+        
+        h1 {
+            color: #2c3e50;
+            text-align: center;
+            font-size: 32px;
+            font-family: 'Georgia', serif;
+            text-decoration: underline;
+            margin-bottom: 10px;
+        }
+        
+        h2 {
+            color: #2980b9;
+            font-size: 24px;
+            font-family: 'Verdana', sans-serif;
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 8px;
+            margin-top: 25px;
+        }
+        
+        h3 {
+            color: #e74c3c;
+            font-size: 20px;
+            font-family: 'Trebuchet MS', sans-serif;
+            margin-top: 20px;
+            text-decoration: overline;
+        }
+        
+        p {
+            margin-bottom: 15px;
+            text-align: justify;
+        }
+        
+        .texto-destacado {
+            font-weight: bold;
+            font-style: italic;
+            color: #8e44ad;
+        }
+        
+        .texto-subrayado {
+            text-decoration: underline;
+            background-color: #fffacd;
+            padding: 2px 4px;
+        }
+        
+        .texto-tachado {
+            text-decoration: line-through;
+            color: #7f8c8d;
+        }
+        
+        .texto-sombra {
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+            font-size: 18px;
+        }
+        
+        .tipografia-cursiva {
+            font-family: 'Times New Roman', serif;
+            font-style: italic;
+            font-size: 17px;
+        }
+        
+        .tipografia-mono {
+            font-family: 'Courier New', monospace;
+            background-color: #f4f4f4;
+            padding: 10px;
+            border-left: 3px solid #2c3e50;
+        }
+        
+        .titulo-enlace {
+            text-decoration: none;
+            color: inherit;
+            transition: all 0.3s ease;
+            padding: 5px 10px;
+            border-radius: 5px;
+            border: 2px dashed #3498db;
+            background-color: #ebf5fb;
+            display: inline-block;
+            position: relative;
+        }
+        
+        .titulo-enlace:hover {
+            background-color: #3498db;
+            color: white;
+            text-decoration: underline;
+            border: 2px solid #2980b9;
+        }
+        
+        .titulo-enlace::after {
+            content: " ";
+            font-size: 0.8em;
+            margin-left: 5px;
+        }
+        
+        ul {
+            padding-left: 25px;
+        }
+        
+        li {
+            margin-bottom: 8px;
+            font-family: 'Arial', sans-serif;
+        }
+        
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            font-family: 'Verdana', sans-serif;
+        }
+        
+        th, td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: left;
+        }
+        
+        th {
+            background-color: #34495e;
+            color: white;
+            font-weight: bold;
+        }
+        
+        .imagen {
+            width: 100%;
+            max-width: 300px;
+            border: 2px solid #bdc3c7;
+            border-radius: 5px;
+        }
+        
+        .indicador-enlace {
+            display: inline-block;
+            background-color: #3498db;
+            color: white;
+            font-size: 12px;
+            padding: 2px 6px;
+            border-radius: 3px;
+            margin-left: 10px;
+            vertical-align: middle;
+        }
+        
+        .formulario-container {
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        
+        .formulario-seccion {
+            width: 100%;
+            border: 1px solid #ccc;
+            margin: 20px 0;
+            padding: 20px;
+            background-color: #f9f9f9;
+            border-radius: 8px;
+        }
+        
+        .form-label {
+            font-size: 14px;
+            display: block;
+            width: 100%;
+            margin-bottom: 5px;
+            font-weight: bold;
+            color: #2c3e50;
+        }
+        
+        .form-input, .form-textarea, .form-select {
+            margin-bottom: 20px;
+            width: 100%;
+            padding: 10px;
+            -webkit-box-sizing: border-box;
+            -moz-box-sizing: border-box;
+            box-sizing: border-box;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            font-family: 'Arial', sans-serif;
+            font-size: 14px;
+        }
+        
+        .form-input:focus, .form-textarea:focus, .form-select:focus {
+            border: 1px solid #1668C4;
+            outline: none;
+            box-shadow: 0 0 5px rgba(22, 104, 196, 0.3);
+        }
+        
+        .form-submit {
+            margin-bottom: 0;
+            background: #1668C4;
+            color: #fff;
+            border: none;
+            padding: 12px 20px;
+            border-radius: 4px;
+            font-size: 16px;
+            cursor: pointer;
+            width: 100%;
+            transition: background 0.3s ease;
+        }
+        
+        .form-submit:hover {
+            background: #4A88F4;
+        }
+        
+        .form-group {
+            margin-bottom: 15px;
+        }
+        
+        .radio-group, .checkbox-group {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            margin-top: 5px;
+        }
+        
+        .radio-option, .checkbox-option {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+        
+        .required {
+            color: #e74c3c;
+        }
+        
+        @media (max-width: 768px) {
+            .layout-contenedor {
+                flex-direction: column;
+                padding: 0 10px;
+            }
+            
+            .layout-contenido {
+                padding-right: 0;
+            }
+            
+            .layout-sidebar {
+                margin-left: 0;
+                margin-top: 20px;
+            }
+            
+            .layout-menu {
+                flex-wrap: wrap;
+            }
+            
+            .layout-menu a {
+                margin: 5px;
+                padding: 8px 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header class="layout-cabecera">
+        <h1 class="texto-sombra">FM - Tipos de Aprendizaje y Autismo</h1>
+        <p>Recursos educativos sobre estilos de aprendizaje y espectro autista</p>
+    </header>
+    
+    <nav class="layout-menu">
+        <a href="#inicio">Inicio</a>
+        <a href="#aprendizaje">Acerca de</a>
+        <a href="#autismo">Servicios</a>
+        <a href="#formulario">Contacto</a>
+    </nav>
+    
+    <div class="layout-contenedor">
+        <main class="layout-contenido">
+            <div class="contenedor">
+                <div class="seccion" id="inicio">
+                    <h2>Este es el título de mi sitio web</h2>
+                    <p>Bienvenido a nuestro sitio web especializado en tipos de aprendizaje y autismo. Aquí encontrarás información completa y detallada sobre los diferentes estilos de aprendizaje y los diversos tipos dentro del espectro autista, así como estrategias de apoyo para cada caso.</p>
+                    <p>Nuestro objetivo es proporcionar recursos educativos accesibles para padres, educadores, profesionales y cualquier persona interesada en comprender mejor estas áreas del desarrollo humano.</p>
+                    <hr class="layout-separador">
+                </div>
+                
+                <div class="seccion" id="aprendizaje">
+                    <h2>
+                        <a href="https://innovaschools.edu.mx/blog/estilos-de-aprendizaje/" class="titulo-enlace" target="_blank">
+                            Estilos de Aprendizaje
+                        </a>
+                        <span class="indicador-enlace">Haz clic</span>
+                    </h2>
+                    
+                    <div class="contenedor-imagenes">
+                        <div class="caja-imagen">
+                            <img src="https://lucaedu.com/wp-content/uploads/2022/02/que-es-el-aprendizaje-visual.jpg" alt="Aprendizaje Visual" class="imagen">
+                            <p><strong>Aprendizaje Visual</strong></p>
+                        </div>
+                        <div class="caja-imagen">
+                            <img src="https://lucaedu.com/wp-content/uploads/2022/01/Banner-EstiloAprendizajeAuditivo.jpg" alt="Aprendizaje Auditivo" class="imagen">
+                            <p><strong>Aprendizaje Auditivo</strong></p>
+                        </div>
+                    </div>
+                    
+                    <h3>Aprendizaje Visual</h3>
+                    <p>Las personas con <span class="texto-destacado">este estilo aprenden mejor</span> cuando la información se presenta de manera visual, como diagramas, gráficos o imágenes. Representan aproximadamente el 65% de la población. Su memoria visual es excepcional y pueden recordar con facilidad información presentada en formatos como mapas mentales, líneas de tiempo, infografías y presentaciones con elementos gráficos. Suelen ser organizados y metódicos, prefiriendo instrucciones escritas antes que verbales. Para optimizar su aprendizaje, se recomienda utilizar colores, símbolos y espaciado visual que facilite la comprensión y retención de información.</p>
+                    
+                    <h3>Aprendizaje Auditivo</h3>
+                    <p>Estos aprendices <span class="texto-subrayado">procesan mejor la información</span> a través del sonido. Prefieren escuchar explicaciones y participar en discusiones. Constituyen alrededor del 30% de la población estudiantil. Tienen una gran capacidad para recordar conversaciones, melodías y tonos de voz. Aprenden eficazmente mediante podcasts, audiolibros, debates grupales y explicaciones orales detalladas. Suelen leer en voz alta o susurrar para procesar información escrita. Les beneficia grabar clases, utilizar mnemotecnias rítmicas y participar activamente en sesiones de preguntas y respuestas.</p>
+                    
+                    <h3>Aprendizaje Kinestésico</h3>
+                    <p>Los aprendices kinestésicos <span class="texto-tachado">necesitan movimiento</span> y experiencia práctica. Aprenden mejor haciendo y experimentando directamente. Representan aproximadamente el 5% de la población, aunque muchos presentan combinaciones con otros estilos. Tienen excelente memoria muscular y aprenden mediante la acción física. Necesitan pausas frecuentes para moverse y procesan información mientras realizan actividades como caminar o manipular objetos. Las estrategias efectivas incluyen aprendizaje basado en proyectos, experimentos de laboratorio, role-playing, construcciones manuales y cualquier actividad que implique manipulación física de materiales de aprendizaje.</p>
+                    
+                    <h3>Aprendizaje Lectoescritor</h3>
+                    <p>Este estilo, a veces considerado como una variante del visual, se caracteriza por la preferencia hacia la palabra escrita. Los aprendices lectoescritores procesan información eficientemente mediante la lectura y escritura. Disfrutan tomando notas detalladas, haciendo resúmenes, leyendo textos extensos y organizando información en esquemas escritos. Tienen alta capacidad de análisis textual y prefieren materiales como libros, artículos y documentos escritos sobre formatos audiovisuales. Representan un porcentaje significativo de la población académica y suelen destacar en entornos educativos tradicionales basados en texto.</p>
+                    <hr class="layout-separador">
+                </div>
+                
+                <div class="seccion" id="autismo">
+                    <h2>
+                        <a href="https://clinicauner.es/cuales-son-los-5-tipos-de-autismo/" class="titulo-enlace" target="_blank">
+                            Tipos de Autismo
+                        </a>
+                        <span class="indicador-enlace">Haz clic</span>
+                    </h2>
+                    
+                    <img src="https://static.wixstatic.com/media/630ed0_e43593ce231d478d983805ac7ebb103c~mv2.jpg/v1/fill/w_873,h_960,al_c,q_85/630ed0_e43593ce231d478d983805ac7ebb103c~mv2.jpg" alt="Espectro Autista" class="imagen-flotante">
+                    
+                    <h3>Autismo (Síndrome de Kanner)</h3>
+                    <p class="tipografia-cursiva">Forma clásica de autismo con dificultades en interacción social, comunicación y comportamientos repetitivos. Descrito por primera vez por Leo Kanner en 1943, se caracteriza por alteraciones cualitativas en la reciprocidad social, la comunicación y patrones de comportamiento, intereses y actividades restrictivos y repetitivos. Las personas con este tipo de autismo pueden presentar desafíos significativos en el desarrollo del lenguaje, dificultades para comprender convenciones sociales y comportamientos no verbales. Muchos muestran hipersensibilidad o hiposensibilidad sensorial y pueden desarrollar intereses intensos y altamente focales en temas específicos. La intervención temprana y especializada es crucial para el desarrollo de habilidades comunicativas y sociales.</p>
+                    
+                    <h3>Síndrome de Asperger</h3>
+                    <p>Parte del espectro autista con dificultades en interacción social pero con desarrollo del lenguaje típico o superior. Descrito por Hans Asperger en 1944, se caracteriza por desafíos en la interacción social reciprocidad emocional, junto con intereses restringidos y patrones de comportamiento repetitivos, pero sin retraso significativo en el desarrollo del lenguaje o cognitivo. Las personas con Asperger suelen tener un vocabulario avanzado para su edad, intereses intensos en temas específicos y pueden mostrar torpeza motriz. Tienen dificultades para interpretar el lenguaje no verbal, entender ironía o dobles sentidos, y adaptarse a cambios inesperados en rutinas. Muchos desarrollan talentos excepcionales en sus áreas de interés.</p>
+                    
+                    <h3>Trastorno Generalizado del Desarrollo No Especificado (PDD-NOS)</h3>
+                    <p>Cuando una persona muestra algunos síntomas de autismo pero no cumple todos los criterios para otros trastornos. Considerado un diagnóstico "atípico" dentro del espectro, el PDD-NOS se aplica cuando existen alteraciones graves en el desarrollo de la interacción social recíproca, habilidades de comunicación verbal y no verbal, o presencia de comportamientos, intereses y actividades estereotipadas, pero no se cumplen completamente los criterios para otros trastornos del espectro autista. Las manifestaciones pueden ser más leves, atípicas o presentarse después de los 3 años de edad. Este diagnóstico reconoce la diversidad de presentaciones dentro del espectro autista.</p>
+                    
+                    <h3>Trastorno Desintegrativo Infantil</h3>
+                    <p>También conocido como síndrome de Heller, es una condición rara caracterizada por un desarrollo aparentemente normal durante al menos los primeros dos años de vida, seguido de una regresión significativa en múltiples áreas de funcionamiento. Los niños afectados pierden habilidades previamente adquiridas en áreas como lenguaje, habilidades sociales, control intestinal y vesical, habilidades motoras y juego. Esta regresión suele ocurrir entre los 3 y 4 años de edad y el deterioro es typically severo y permanente. Es el tipo menos común dentro del espectro autista, afectando aproximadamente 1 de cada 100,000 niños.</p>
+                    
+                    <h3>Autismo de Alto Funcionamiento</h3>
+                    <p>Término informal utilizado para describir a personas en el espectro autista que tienen capacidades cognitivas promedio o superiores al promedio y habilidades verbales desarrolladas. Aunque no es un diagnóstico oficial, describe a individuos que pueden manejarse con cierta independencia pero que siguen presentando desafíos significativos en comunicación social, flexibilidad de pensamiento y adaptación a cambios. Muchos tienen talentos especiales en áreas como matemáticas, ciencias, informática o arte, y pueden desarrollar estrategias de compensación que les permiten funcionar académica o laboralmente, aunque el esfuerzo implique un desgaste significativo.</p>
+                    
+                    <div class="tipografia-mono">
+                        <p>Nota: El autismo es un espectro, lo que significa que cada persona es única y puede presentar diferentes características. El Manual Diagnóstico y Estadístico de los Trastornos Mentales (DSM-5) actualmente unifica estos diagnósticos bajo la categoría de Trastorno del Espectro Autista (TEA), reconociendo que existen diferentes niveles de necesidad de apoyo. La neurodiversidad enfatiza que las diferencias neurológicas deben ser reconocidas y respetadas como cualquier otra variación humana.</p>
+                    </div>
+                    <hr class="layout-separador">
+                </div>
+                
+                <div class="seccion">
+                    <h2>Características del Espectro Autista</h2>
+                    
+                    <ul>
+                        <li><span class="texto-subrayado">Dificultades en comunicación social</span> - Incluyen desafíos en la reciprocidad conversacional, comprensión de perspectivas ajenas, uso y comprensión del lenguaje no verbal (contacto visual, gestos, expresiones faciales), y ajuste del comportamiento según diferentes contextos sociales.</li>
+                        <li><span class="texto-destacado">Comportamientos repetitivos</span> - Movimientos estereotipados o repetitivos (aletear manos, balancearse), uso repetitivo de objetos (alinear juguetes, girar ruedas) o lenguaje repetitivo (ecolalia, frases idiosincrásicas).</li>
+                        <li>Intereses restringidos - Fijación intensa en temas específicos, a veces inusuales por su intensidad o enfoque. Estos intereses pueden ser altamente focales y consumir tiempo y atención significativos.</li>
+                        <li><span class="texto-tachado">Sensibilidad sensorial</span> - Respuestas inusuales a estímulos sensoriales, que pueden incluir hipersensibilidad (molestia por sonidos, texturas, luces o olores que otros no notan) o hiposensibilidad (búsqueda de estímulos intensos, alta tolerancia al dolor).</li>
+                        <li>Necesidad de rutinas - Insistencia en la invarianza del ambiente, resistencia a cambios y adherencia a patrones no funcionales de comportamiento verbal o no verbal. Los cambios inesperados pueden generar ansiedad significativa.</li>
+                        <li>Dificultades en la teoría de la mente - Desafíos para comprender que otras personas tienen pensamientos, creencias, intenciones y perspectivas diferentes a las propias.</li>
+                        <li>Procesamiento ejecutivo atípico - Dificultades en planificación, organización, flexibilidad cognitiva, memoria de trabajo y autorregulación que afectan la capacidad para iniciar, mantener y completar tareas.</li>
+                    </ul>
+                    
+                    <table>
+                        <tr>
+                            <th>Área</th>
+                            <th>Características</th>
+                            <th>Ejemplos</th>
+                            <th>Estrategias de Apoyo</th>
+                        </tr>
+                        <tr>
+                            <td>Social</td>
+                            <td>Dificultades en interacción social</td>
+                            <td>Contacto visual limitado, dificultad para hacer amigos, problemas para entender chistes o ironía</td>
+                            <td>Enseñanza explícita de habilidades sociales, historias sociales, modelado de interacciones</td>
+                        </tr>
+                        <tr>
+                            <td>Comunicación</td>
+                            <td>Retos en comunicación verbal y no verbal</td>
+                            <td>Lenguaje literal, ecolalia, dificultad con el lenguaje figurativo, tono de voz monótono</td>
+                            <td>Sistemas aumentativos de comunicación, apoyos visuales, instrucción directa en pragmática</td>
+                        </tr>
+                        <tr>
+                            <td>Conductual</td>
+                            <td>Comportamientos repetitivos e intereses restringidos</td>
+                            <td>Movimientos estereotipados, adherencia a rutinas, intereses intensos en temas específicos</td>
+                            <td>Horarios visuales, transiciones preparadas, incorporación de intereses en actividades</td>
+                        </tr>
+                        <tr>
+                            <td>Sensorial</td>
+                            <td>Procesamiento sensorial atípico</td>
+                            <td>Hipersensibilidad a sonidos/texturas, fascinación por luces/movimientos, postura inusual</td>
+                            <td>Adaptaciones ambientales, herramientas sensoriales, espacios tranquilos para regularse</td>
+                        </tr>
+                    </table>
+                    <hr class="layout-separador">
+                </div>
+                
+                <div class="seccion">
+                    <h2>Estrategias de Apoyo</h2>
+                    
+                    <div class="contenedor-imagenes">
+                        <div class="caja-imagen">
+                            <img src="https://editorialcepe.es/wp-content/uploads/2024/10/Imagen-Apoyos-visuales-scaled-e1729850355810.jpg" alt="Apoyo Visual" class="imagen">
+                            <p><strong>Apoyos Visuales</strong></p>
+                        </div>
+                        <div class="caja-imagen">
+                            <img src="https://www.jibble.io/wp-content/uploads/2025/04/diferencia-rutinas-y-habitos.png.webp" alt="Rutinas" class="imagen">
+                            <p><strong>Rutinas Estructuradas</strong></p>
+                        </div>
+                    </div>
+                    
+                    <h3>Para Estilos de Aprendizaje</h3>
+                    <ul>
+                        <li>Usar múltiples formas de enseñanza - Combinar métodos visuales, auditivos y kinestésicos para llegar a todos los estudiantes. Implementar el modelo VAK (Visual-Auditivo-Kinestésico) que reconoce y atiende a los diferentes estilos de aprendizaje presentes en cualquier grupo.</li>
+                        <li>Ofrecer diferentes opciones para aprender - Permitir que los estudiantes demuestren su comprensión a través de diversos formatos (presentaciones, escritos, proyectos prácticos). Implementar el Diseño Universal para el Aprendizaje (DUA) que proporciona múltiples medios de representación, acción y expresión y compromiso.</li>
+                        <li>Proporcionar retroalimentación - Dar comentarios específicos y constructivos que ayuden a los estudiantes a entender sus fortalezas y áreas de mejora. La retroalimentación debe ser oportuna, concreta y centrada en el proceso más que solo en el resultado.</li>
+                        <li>Crear ambientes de aprendizaje flexibles - Diseñar espacios que permitan el movimiento, el trabajo colaborativo y momentos de concentración individual. Incluir zonas para diferentes tipos de actividades y necesidades sensoriales.</li>
+                        <li>Fomentar la metacognición - Enseñar a los estudiantes a reconocer sus propios estilos de aprendizaje y a desarrollar estrategias que les funcionen. Esto incluye autorreflexión sobre procesos de aprendizaje y desarrollo de técnicas de estudio personalizadas.</li>
+                    </ul>
+                    
+                    <h3>Para Personas con Autismo</h3>
+                    <ul>
+                        <li>Establecer rutinas - Crear horarios predecibles y preparar para transiciones. Las rutinas visuales, los calendarios mensuales y los avisos anticipados de cambios reducen la ansiedad y facilitan la autorregulación.</li>
+                        <li>Usar apoyos visuales - Implementar pictogramas, agendas visuales, historias sociales y organizadores gráficos. Estos recursos hacen que la información abstracta sea concreta y comprensible, facilitando la comunicación y la comprensión de expectativas.</li>
+                        <li>Crear entornos tranquilos - Minimizar estímulos sensoriales abrumadores como luces brillantes o ruidos fuertes. Diseñar espacios con iluminación natural, colores neutros, áreas de trabajo definidas y acceso a espacios de calma cuando sea necesario.</li>
+                        <li>Enseñar habilidades sociales - Instruir explícitamente en reconocimiento de emociones, conversación recíproca y resolución de conflictos. Utilizar modelado, role-playing y retroalimentación específica para desarrollar competencias sociales.</li>
+                        <li>Respetar las necesidades sensoriales - Reconocer y acomodar las diferencias en procesamiento sensorial proporcionando acceso a herramientas como auriculares canceladores de ruido, cojines de posicionamiento, juguetes fidget o espacios para movimiento.</li>
+                        <li>Fomentar los intereses especiales - Incorporar las pasiones y talentos de la persona en actividades de aprendizaje y oportunidades sociales. Los intereses intensos pueden ser puertas de entrada al aprendizaje y bases para el desarrollo de habilidades.</li>
+                        <li>Promover la autodeterminación - Enseñar habilidades de autodefensa, toma de decisiones y establecimiento de metas. Empoderar a las personas en el espectro para que participen activamente en las decisiones sobre su educación y vida.</li>
+                    </ul>
+                    
+                    <div class="tipografia-mono">
+                        <p>Las estrategias de apoyo efectivas reconocen que cada persona es única. Lo que funciona para un individuo puede no funcionar para otro, incluso si comparten diagnóstico o estilo de aprendizaje similar. La evaluación continua y la flexibilidad en la implementación de apoyos son esenciales para el éxito.</p>
+                    </div>
+                    <hr class="layout-separador">
+                </div>
+                
+                <div class="seccion" id="formulario">
+                    <h2>Formulario de Consulta</h2>
+                    <p>Complete el siguiente formulario para obtener más información o realizar consultas sobre estilos de aprendizaje y autismo.</p>
+                    
+                    <div class="formulario-container">
+                        <form class="formulario-seccion">
+                            <div class="form-group">
+                                <label for="nombre" class="form-label">Nombre completo <span class="required">*</span></label>
+                                <input type="text" id="nombre" name="nombre" class="form-input" placeholder="Escribe tu nombre" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="email" class="form-label">Correo electrónico <span class="required">*</span></label>
+                                <input type="email" id="email" name="email" class="form-input" placeholder="Escribe tu email" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="telefono" class="form-label">Teléfono</label>
+                                <input type="tel" id="telefono" name="telefono" class="form-input" placeholder="Escribe tu teléfono">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="edad" class="form-label">Edad</label>
+                                <input type="number" id="edad" name="edad" class="form-input" placeholder="Tu edad" min="1" max="120">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="interes" class="form-label">¿Qué tema le interesa más? <span class="required">*</span></label>
+                                <select id="interes" name="interes" class="form-select" required>
+                                    <option value="">Seleccione una opción</option>
+                                    <option value="aprendizaje">Estilos de Aprendizaje</option>
+                                    <option value="autismo">Tipos de Autismo</option>
+                                    <option value="estrategias">Estrategias de Apoyo</option>
+                                    <option value="todos">Todos los temas</option>
+                                </select>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label class="form-label">¿Con cuál estilo de aprendizaje se identifica?</label>
+                                <div class="radio-group">
+                                    <div class="radio-option">
+                                        <input type="radio" id="visual" name="estilo" value="visual">
+                                        <label for="visual">Visual</label>
+                                    </div>
+                                    <div class="radio-option">
+                                        <input type="radio" id="auditivo" name="estilo" value="auditivo">
+                                        <label for="auditivo">Auditivo</label>
+                                    </div>
+                                    <div class="radio-option">
+                                        <input type="radio" id="kinestesico" name="estilo" value="kinestesico">
+                                        <label for="kinestesico">Kinestésico</label>
+                                    </div>
+                                    <div class="radio-option">
+                                        <input type="radio" id="lectoescritor" name="estilo" value="lectoescritor">
+                                        <label for="lectoescritor">Lectoescritor</label>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label class="form-label">¿Qué tipo de información desea recibir?</label>
+                                <div class="checkbox-group">
+                                    <div class="checkbox-option">
+                                        <input type="checkbox" id="recursos" name="recursos" value="recursos">
+                                        <label for="recursos">Recursos educativos</label>
+                                    </div>
+                                    <div class="checkbox-option">
+                                        <input type="checkbox" id="noticias" name="noticias" value="noticias">
+                                        <label for="noticias">Noticias y actualizaciones</label>
+                                    </div>
+                                    <div class="checkbox-option">
+                                        <input type="checkbox" id="eventos" name="eventos" value="eventos">
+                                        <label for="eventos">Eventos y talleres</label>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="ocupacion" class="form-label">Ocupación</label>
+                                <input type="text" id="ocupacion" name="ocupacion" class="form-input" placeholder="Ej: Estudiante, Docente, Padre/Madre, Profesional">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="consulta" class="form-label">Consulta o comentario <span class="required">*</span></label>
+                                <textarea id="consulta" name="consulta" class="form-textarea" placeholder="Escribe tu consulta o comentario" rows="4" required></textarea>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="fecha" class="form-label">Fecha de hoy</label>
+                                <input type="date" id="fecha" name="fecha" class="form-input">
+                            </div>
+                            
+                            <input type="submit" value="Enviar formulario" class="form-submit">
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </main>
+        
+        <aside class="layout-sidebar">
+            <h2>Este es mi Sidebar</h2>
+            <p>Las personas con autismo a menudo procesan la información de manera diferente, y sus estilos de aprendizaje más comunes son el visual, el auditivo y el kinestésico. 
+			El aprendizaje visual implica el uso de imágenes y diagramas, el auditivo se basa en instrucciones habladas y el kinestésico se apoya en el movimiento y las actividades prácticas. 
+			Comprender y adaptarse a estos estilos de aprendizaje individuales es clave para un apoyo educativo exitoso.<p/>
+
+            
+            <h2>Recursos Adicionales</h2>
+            <ul>
+                <li>Guías de Aprendizaje Visual</li>
+                <li>Estrategias para Autismo</li>
+                <li>Materiales Educativos</li>
+                <li>Talleres Virtuales</li>
+                <li>Foros de Discusión</li>
+                <li>Biblioteca Digital</li>
+            </ul>
+            
+            <h2>Contacto Rápido</h2>
+            <p>Email: info@aprendizajeautismo.com</p>
+            <p>Teléfono: (833)-208-5302</p>
+            <p>Horario: Lunes a Viernes 9:00 - 18:00</p>
+        </aside>
+    </div>
+    
+    <footer class="layout-pie">
+        <p>BARRIOS TREJO-FLORES PÉREZ </p>
+        <p>© 2025 Tipos de Aprendizaje y Autismo - Todos los derechos reservados</p>
+        <p>Este sitio web es solo con fines educativos</p>
+    </footer>
+</body>
+</html>
